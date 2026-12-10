@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精东传谋在线观看 | 逐帧影评与剧集解析专栏</title>
+<meta name="description" content="精东传谋在线观看，影迷自建的剧集逐帧解读与观影指南，深度分析人物、叙事与视听细节，提供可读性强的追剧札记。">
+<meta name="keywords" content="精东传谋在线观看,剧集解析,影评专栏,人物弧光,观影指南">
+<link rel="canonical" href="https://www.example.com/jingdong-chuanmou">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#114a9c;
+  --accent:#e8543f;
+  --ink:#141a22;
+  --ink-2:#42526b;
+  --line:#dbe4f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --soft:#eaf1fc;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,40,80,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline-offset:3px}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(245,248,253,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--ink)}
+.logo span.mark{
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#4f9bff);color:#fff;font-size:.9rem;letter-spacing:.5px;
+}
+nav.main ul{display:flex;gap:1.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{color:var(--ink-2);font-size:.94rem;font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a:focus-visible,nav.main a[aria-current="true"]{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.28rem .55rem .28rem .8rem}
+.search-box input{border:0;outline:0;background:transparent;width:9.5rem;font-size:.9rem;color:var(--ink);font-family:inherit}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.84rem;cursor:pointer;font-family:inherit}
+.search-box button:hover{background:var(--brand-dark)}
+.menu-btn{display:none;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;color:var(--ink)}
+/* hero */
+.hero{padding:3.2rem 0 2.6rem;background:
+  radial-gradient(1200px 420px at 78% -12%,#dbe9ff 0%,rgba(219,233,255,0) 62%),
+  linear-gradient(180deg,#f7faff,#f5f8fd);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--brand);background:var(--soft);padding:.3rem .75rem;border-radius:999px;margin-bottom:.9rem}
+h1{font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.25;margin:0 0 1rem;letter-spacing:-.01em}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.5rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.72rem 1.3rem;border-radius:999px;font-weight:700;font-size:.94rem;cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn.primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn.ghost{background:var(--card);color:var(--brand);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#dfe9f8}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(10,20,40,0),rgba(10,20,40,.78));color:#fff;font-size:.84rem;padding:1.9rem .95rem .75rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem}
+.stat b{display:block;font-size:1.32rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+/* sections */
+section{padding:3rem 0}
+.section-head{margin-bottom:1.8rem;max-width:760px}
+h2{font-size:clamp(1.32rem,2.6vw,1.85rem);margin:0 0 .55rem;letter-spacing:-.01em}
+.section-head p{margin:0;color:var(--ink-2)}
+h3{font-size:1.08rem;margin:0 0 .4rem}
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3f5}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#e3ecfa}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.045)}
+.card .body{padding:1.05rem 1.1rem 1.2rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin:.3rem 0 .8rem}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-dark);background:var(--soft);border-radius:6px;padding:.16rem .5rem;margin-bottom:.5rem}
+.meta{display:flex;align-items:center;gap:.9rem;font-size:.8rem;color:#6b7c96;flex-wrap:wrap}
+.actions{display:flex;gap:.5rem;margin-top:.85rem;flex-wrap:wrap}
+.act{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .16s ease}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act[aria-pressed="true"]{background:var(--soft);border-color:#b7d0f6;color:var(--brand-dark)}
+/* list article */
+.article-wrap{display:grid;grid-template-columns:1fr 320px;gap:2rem;align-items:start}
+.article{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem}
+.article h2{font-size:1.5rem}
+.article p{color:var(--ink-2);margin:0 0 1rem}
+.article h3{margin-top:1.5rem;color:var(--ink)}
+blockquote{margin:1.4rem 0;padding:.9rem 1.1rem;border-left:4px solid var(--brand);background:var(--soft);border-radius:0 10px 10px 0;color:var(--ink)}
+blockquote p{margin:0;color:var(--ink)}
+.side{display:grid;gap:1.1rem}
+.side .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem}
+.side .box h3{font-size:1rem;margin-bottom:.7rem}
+.side ul{list-style:none;margin:0;padding:0}
+.side li{padding:.5rem 0;border-bottom:1px dashed var(--line);font-size:.9rem}
+.side li:last-child{border-bottom:0}
+.side li a{color:var(--ink-2)}
+.side li a:hover{color:var(--brand)}
+/* filter + faq */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.42rem .95rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .16s ease}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{text-align:center;color:var(--ink-2);font-size:.95rem;padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+.faq{display:grid;gap:.7rem}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:border-color .18s ease}
+.faq details[open]{border-color:#b7d0f6}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.75rem 0 0;color:var(--ink-2);font-size:.92rem}
+/* timeline */
+.timeline{display:grid;gap:1rem}
+.tl-item{display:grid;grid-template-columns:104px 1fr;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem}
+.tl-item time{font-weight:800;color:var(--brand);font-size:.92rem}
+.tl-item p{margin:.2rem 0 0;color:var(--ink-2);font-size:.93rem}
+/* newsletter */
+.cta{background:linear-gradient(135deg,#123a7a,#1f6feb);border-radius:20px;color:#fff;padding:2.2rem 1.8rem;display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#d7e6ff;margin:0;font-size:.95rem}
+.cta form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta input[type="email"]{flex:1 1 12rem;min-width:0;border:0;border-radius:999px;padding:.72rem 1rem;font-family:inherit;font-size:.9rem;outline:0}
+.cta input[type="email"]:focus{box-shadow:0 0 0 3px rgba(255,255,255,.4)}
+.cta button{border:0;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;padding:.72rem 1.35rem;cursor:pointer;font-family:inherit}
+.cta button:hover{filter:brightness(1.08)}
+.form-note{font-size:.82rem;color:#cfe0ff;margin:.5rem 0 0;min-height:1.2em}
+/* footer */
+footer.site{background:#0e1b2e;color:#b9c7db;padding:2.6rem 0 1.6rem;margin-top:2rem}
+footer.site .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer.site a{color:#b9c7db;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{padding:.28rem 0;font-size:.9rem}
+footer.site p{font-size:.88rem;margin:0 0 .6rem;color:#93a6bf}
+.copy{border-top:1px solid #24344c;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8296b0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast + backtop */
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#0e1b2e;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backtop{position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);display:none;z-index:110}
+#backtop.show{display:block}
+#backtop:hover{background:var(--brand);color:#fff}
+.modal{position:fixed;inset:0;background:rgba(10,22,40,.55);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:130}
+.modal.open{display:flex}
+.modal .panel{background:#fff;border-radius:16px;max-width:420px;width:100%;padding:1.4rem 1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem}
+.modal .panel .btn{padding:.55rem 1rem;font-size:.86rem}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .article-wrap{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  footer.site .fgrid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .menu-btn{display:inline-block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;width:92%;margin:0 auto}
+  nav.main a{display:block;padding:.7rem .2rem;border-bottom:1px solid var(--line)}
+  nav.main li:last-child a{border-bottom:0}
+  .search-box{display:none}
+  .stats{grid-template-columns:1fr 1fr}
+  .g3,.g2{grid-template-columns:1fr}
+  .article{padding:1.3rem}
+  section{padding:2.2rem 0}
+  .tl-item{grid-template-columns:1fr;gap:.35rem}
+  .hero{padding:2.2rem 0 1.8rem}
+  .copy{flex-direction:column;gap:.4rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container bar">
+    <a class="logo" href="#top" aria-label="精东传谋在线观看 观影札记首页">
+      <span class="mark" aria-hidden="true">精东</span>
+      <span>传谋观影札记</span>
+    </a>
+    <nav class="main" id="navMain" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" aria-current="true">栏目简介</a></li>
+        <li><a href="#notes">逐帧解析</a></li>
+        <li><a href="#people">人物弧光</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">投稿订阅</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <div class="search-box">
+        <label for="siteSearch" class="skip">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索解析/人物/资讯" autocomplete="off">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+      <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="navMain">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">剧情 · 叙事 · 视听解读</span>
+          <h1 id="heroTitle">精东传谋在线观看</h1>
+          <p class="lead">这里是一份写给剧迷的“精东传谋在线观看”观影札记：我们从镜头语言、人物动机和叙事节奏出发，把一部剧拆成可以被讨论的细节，帮助你在观看前后都找到值得停留的片段。</p>
+          <div class="btns">
+            <a class="btn primary" href="#notes">阅读逐帧解析</a>
+            <a class="btn ghost" href="#join">订阅更新提醒</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>128</b><span>篇逐帧札记</span></div>
+            <div class="stat"><b>36</b><span>位人物小传</span></div>
+            <div class="stat"><b>每周</b><span>两次内容更新</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="影院放映厅的座椅与银幕，象征精东传谋在线观看的观影场景">
+          <figcaption>在光影与叙事之间，记录每一次值得回看的画面。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="introTitle">关于这份观影札记</h2>
+        <p>我们把“精东传谋在线观看”当作一个持续更新的阅读入口：不是替你做判断，而是把剧作里的线索摆到台面上，让每一次观看都更有参与感。以下三个方向，是栏目长期投入的部分。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=760&q=70" alt="电影胶片与放映机的细节画面，对应叙事结构解析栏目"></div>
+          <div class="body">
+            <span class="tag">叙事结构</span>
+            <h3>从开场十分钟看叙事野心</h3>
+            <p>很多剧情在开场就埋下时间线与非线性的痕迹。我们逐段标记转场节点，让“精东传谋在线观看”的观看体验从被动接受变成主动发现。</p>
+            <div class="meta"><span>更新于 2026-11-28</span><span>阅读 4.2k</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=760&q=70" alt="电影院大厅灯箱与海报，对应人物弧光观察栏目"></div>
+          <div class="body">
+            <span class="tag">人物观察</span>
+            <h3>角色动机比台词更早说话</h3>
+            <p>一次迟疑、一个反复出现的道具，都是人物弧光的注脚。我们整理性格转变的关键节点，配合“精东传谋在线观看”的剧情推进逐条对照。</p>
+            <div class="meta"><span>更新于 2026-11-22</span><span>阅读 3.6k</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=760&q=70" alt="放映厅内景与银幕光线，对应视听语言笔记栏目"></div>
+          <div class="body">
+            <span class="tag">视听语言</span>
+            <h3>色调与声音如何替情绪定调</h3>
+            <p>镜头景别、环境音与配乐留白共同构成情绪底色。我们把可回看的视听段落抽出来，作为“精东传谋在线观看”之外的延伸阅读。</p>
+            <div class="meta"><span>更新于 2026-11-18</span><span>阅读 2.9k</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" aria-labelledby="notesTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="notesTitle">逐帧解析卡片</h2>
+        <p>按你关心的方向筛选：叙事、人物、视听或幕后。每张卡片都是一次可讨论的观看切口，也方便检索“精东传谋在线观看”相关线索。</p>
+      </div>
+      <div class="filters" role="group" aria-label="解析按类别筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="叙事">叙事</button>
+        <button class="chip" type="button" data-filter="人物">人物</button>
+        <button class="chip" type="button" data-filter="视听">视听</button>
+        <button class="chip" type="button" data-filter="幕后">幕后</button>
+      </div>
+      <div class="grid g3" id="cardGrid">
+        <article class="card" data-cat="叙事">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=760&q=70" alt="倒映在玻璃上的城市夜景，用于解释叙事时间线的剪辑处理"></div>
+          <div class="body">
+            <span class="tag">叙事</span>
+            <h3>三条时间轴的缝合方式</h3>
+            <p>回顾段落与当下线交错出现，剪辑点并非随意。把闪回场景的色调与道具做一次对照，就能看出“精东传谋在线观看”里被有意藏起的因果。</p>
+            <div class="meta"><span>2026-11-30</span><span>约 6 分钟</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">126</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="人物">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=760&q=70" alt="人物侧脸剪影，对应人物动机与性格转变的观察"></div>
+          <div class="body">
+            <span class="tag">人物</span>
+            <h3>一句没有说完的告别</h3>
+            <p>主角在走廊的停顿比台词更响亮。我们记录下呼吸节奏与视线落点，解释这个角色为何会在“精东传谋在线观看”的中段做出转折选择。</p>
+            <div class="meta"><span>2026-11-27</span><span>约 5 分钟</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">204</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="视听">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=760&q=70" alt="舞台灯光与投影光线，用于说明色调与情绪的关系"></div>
+          <div class="body">
+            <span class="tag">视听</span>
+            <h3>冷色与暖色的情绪分界</h3>
+            <p>室内戏偏青蓝，回忆段落偏琥珀。色彩并不仅是审美选择，也是时间提示。喜欢“精东传谋在线观看”的观众可以从这里回看镜头语言。</p>
+            <div class="meta"><span>2026-11-24</span><span>约 4 分钟</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">98</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="幕后">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=760&q=70" alt="片场收音设备与场记板，对应幕后制作笔记"></div>
+          <div class="body">
+            <span class="tag">幕后</span>
+            <h3>一场雨戏的调度记录</h3>
+            <p>雨滴反光、伞面角度、演员走位彼此咬合。我们在制作笔记里拆分这场关键戏的调度逻辑，回应“精东传谋在线观看”观众常见的疑问。</p>
+            <div class="meta"><span>2026-11-20</span><span>约 7 分钟</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">157</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="叙事">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=760&q=70" alt="旧放映机与胶片盘，对应剧情伏笔的整理与复盘"></div>
+          <div class="body">
+            <span class="tag">叙事</span>
+            <h3>被忽略的第二个伏笔</h3>
+            <p>首集出现的旧照片在后半程再次入镜，位置与角度都变了。这张卡片整理两条伏笔线，方便在“精东传谋在线观看”后做二次核对。</p>
+            <div class="meta"><span>2026-11-16</span><span>约 5 分钟</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">73</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="人物">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=760&q=70" alt="年轻人在窗边沉思的侧影，用于描述配角的功能性"></div>
+          <div class="body">
+            <span class="tag">人物</span>
+            <h3>配角如何推动主线转向</h3>
+            <p>一句看似随口的提醒，改变了主角的判断。我们梳理配角的三次出场，解释“精东传谋在线观看”里被低估的叙事支点。</p>
+            <div class="meta"><span>2026-11-12</span><span>约 4 分钟</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">89</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有匹配的解析卡片，换个关键词或点击“全部”试试。</p>
+    </div>
+  </section>
+
+  <section id="people" aria-labelledby="peopleTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="peopleTitle">人物弧光与表演细节</h2>
+        <p>人物是叙事的承重墙。这一部分关注角色如何被塑造，也关注表演如何在细微处留白，与“精东传谋在线观看”的剧情节点互相印证。</p>
+      </div>
+      <div class="article-wrap">
+        <article class="article">
+          <h2>当沉默成为台词</h2>
+          <p>在讨论“精东传谋在线观看”的表演时，很多观众会先想到冲突强烈的场面，但真正决定人物走向的，往往是没有台词的那几秒。镜头停在中景，人物视线越过对话者，落在窗外的雨幕上——这段时间没有被对白填满，却让观众理解了角色的退让与不舍。</p>
+          <p>这种处理方式要求演员用呼吸和姿态完成表达。肩线放松、手指轻敲桌沿的频率变化、下颌短暂收紧，都是可以被逐帧观察的表演细节。我们的观影札记会把这些瞬间标注出来，让“精东传谋在线观看”之后的复盘更有抓手。</p>
+          <h3>三个值得回看的表演节点</h3>
+          <p>第一处是主角第一次进入陌生环境时的视线流转，导演用较长的镜头交代他的判断过程；第二处是配角递上物品时手的停顿，表现出关系的微妙变化；第三处是结尾处的回眸，没有解释，却让前文的沉默获得了回应。把这三处连起来看，人物弧光就变得清晰。</p>
+          <blockquote><p>好的表演不是把情绪说出来，而是把情绪留在画面里，让观众自己去捡。这也是我们持续记录精东传谋在线观看相关细节的原因。</p></blockquote>
+          <p>除了表演本身，角色关系的推进也依赖场景空间的安排。餐桌、走廊、车内这些窄小空间，往往比开阔场景更容易产生压迫感，从而放大人物的犹豫。我们在后续札记里会继续补充这些观察。</p>
+        </article>
+        <aside class="side" aria-label="侧边栏内容">
+          <div class="box">
+            <h3>热门人物小传</h3>
+            <ul>
+              <li><a href="#people">主角 · 在犹豫中完成选择</a></li>
+              <li><a href="#people">配角 · 被低估的叙事支点</a></li>
+              <li><a href="#people">对手角色 · 冲突的另一面</a></li>
+              <li><a href="#people">群像 · 环境如何塑造人</a></li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>阅读小贴士</h3>
+            <p style="font-size:.9rem;color:var(--ink-2);margin:0">先看解析卡片，再回到正片核对镜头。也可以把喜欢的卡片收藏起来，下次继续读。</p>
+            <div class="actions">
+              <button class="act save" type="button" aria-pressed="false">收藏本页</button>
+              <button class="act copy" type="button" data-copy="https://www.example.com/jingdong-chuanmou">复制链接</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="newsTitle">动态资讯与更新日志</h2>
+        <p>栏目的更新节奏、选题方向与线下观影活动都会在这里同步，方便关注“精东传谋在线观看”的读者安排自己的阅读计划。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11-30">2026-11-30</time>
+          <div>
+            <h3>逐帧解析新增“时间轴缝合”专题</h3>
+            <p>围绕回顾段落的剪辑逻辑上线三篇文章，附场景对照表，方便读者在观看精东传谋在线观看相关片段时同步查阅。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-24">2026-11-24</time>
+          <div>
+            <h3>人物观察栏目开放读者提问</h3>
+            <p>读者可以提交关于角色动机的问题，编辑部会挑选高频问题整理成问答札记，与精东传谋在线观看的剧情节点一并说明。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-15">2026-11-15</time>
+          <div>
+            <h3>视听语言笔记更新色彩专题</h3>
+            <p>新增色调与情绪关系的对照卡片，补充环境音与配乐留白的分析，帮助读者更系统地理解精东传谋在线观看的视听表达。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-02">2026-11-02</time>
+          <div>
+            <h3>线下观影交流活动记录</h3>
+            <p>本月交流活动围绕叙事结构展开讨论，现场整理了十二条观众提问，后续将以短札记的形式陆续发布。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于阅读方式、内容范围与更新节奏，这里集中回答读者最常提到的问题。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>这份札记和正片观看是什么关系？</summary>
+          <p>札记是观看的延伸，不替代正片。我们更建议先自行观看，再回到解析卡片核对细节，这样“精东传谋在线观看”的体验会更完整，也更容易形成自己的判断。</p>
+        </details>
+        <details>
+          <summary>解析内容会剧透吗？</summary>
+          <p>部分卡片会涉及剧情推进。我们会在卡片开头标注可能提及的剧情区间，介意剧透的读者可以先阅读人物与视听类内容，再阅读叙事类内容。</p>
+        </details>
+        <details>
+          <summary>栏目多久更新一次？</summary>
+          <p>常规更新为每周两次，重要专题会额外增加。你可以在页面底部订阅更新提醒，我们只发送与栏目内容相关的简短通知，不发送无关信息。</p>
+        </details>
+        <details>
+          <summary>如何提交自己的观察与解读？</summary>
+          <p>页面底部提供投稿入口。请附上你观察到的镜头或场景说明，编辑部会在核实后整理发布，并在文末标注来源。</p>
+        </details>
+        <details>
+          <summary>可以转载这些解析内容吗？</summary>
+          <p>欢迎在注明出处并保留原文链接的前提下引用。商业用途请先通过投稿入口联系我们，说明使用场景与范围。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">订阅更新，参与下一次讨论</h2>
+          <p>填写邮箱即可收到栏目更新提醒；如果你想投稿自己的观察，也可以从这里进入。我们更关心具体的镜头与场景，而不是空泛的评价。</p>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label for="email" class="skip">邮箱地址</label>
+            <input id="email" type="email" placeholder="你的邮箱地址" required>
+            <button type="submit">订阅</button>
+          </form>
+          <div class="actions" style="margin-top:.8rem">
+            <button class="btn ghost" type="button" id="openSubmit">投稿入口</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="fgrid">
+      <div>
+        <h3>精东传谋观影札记</h3>
+        <p>一份独立的剧集解析与观影指南，关注叙事结构、人物弧光与视听语言。内容持续更新，欢迎读者参与讨论。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#intro">栏目简介</a></li>
+          <li><a href="#notes">逐帧解析</a></li>
+          <li><a href="#people">人物弧光</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@example.com</li>
+          <li>工作时间：周一至周五</li>
+          <li>内容合作：请通过投稿入口</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 精东传谋观影札记 · 内容仅供阅读交流</span>
+      <span>本页关于“精东传谋在线观看”的讨论为独立观察，不代表任何平台立场。</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backtop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="panel">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>请准备好你观察到的镜头说明与场景位置，发送至 hello@example.com。编辑部会在核实后与您联系。</p>
+    <div class="actions">
+      <button class="btn primary" type="button" data-close>知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"精东传谋观影札记",
+  "url":"https://www.example.com/jingdong-chuanmou",
+  "description":"精东传谋在线观看相关的剧集逐帧解析与观影指南，关注叙事结构、人物弧光与视听语言。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"精东传谋观影札记"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navMain = document.getElementById('navMain');
+  menuBtn.addEventListener('click', function(){
+    var open = navMain.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '关闭' : '菜单';
+  });
+  navMain.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navMain.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  /* 搜索过滤卡片 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okText = !q || text.indexOf(q) !== -1;
+      var show = okCat && okText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+    if(q){
+      showToast('已按“' + searchInput.value.trim() + '”筛选，共 ' + visible + ' 条结果');
+    }
+  }
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applyFilter(); }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.filters .chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏状态 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var on = likeBtn.getAttribute('aria-pressed') === 'true';
+      if(on){ n = Math.max(0, n - 1); likeBtn.setAttribute('aria-pressed','false'); likeBtn.innerHTML = likeBtn.innerHTML.replace('♥','♡'); }
+      else { n = n + 1; likeBtn.setAttribute('aria-pressed','true'); likeBtn.innerHTML = likeBtn.innerHTML.replace('♡','♥'); }
+      numEl.textContent = n;
+      likeBtn.style.color = on ? '' : 'var(--accent)';
+      showToast(on ? '已取消喜欢' : '已记录你的喜欢');
+      return;
+    }
+    var saveBtn = e.target.closest('.act.save');
+    if(saveBtn){
+      var saved = saveBtn.getAttribute('aria-pressed') === 'true';
+      saveBtn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      saveBtn.textContent = saved ? '收藏' : '已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.act.copy');
+    if(copyBtn){
+      var text = copyBtn.getAttribute('data-copy') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          copyBtn.textContent = '已复制';
+          showToast('链接已复制到剪贴板');
+          setTimeout(function(){ copyBtn.textContent = '复制链接'; }, 1800);
+        }).catch(function(){ showToast('复制失败，请手动选择链接'); });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+      return;
+    }
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var email = document.getElementById('email');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formNote.textContent = '请输入有效的邮箱地址后再订阅。';
+      formNote.style.color = '#ffd7cf';
+      email.focus();
+      return;
+    }
+    formNote.textContent = '订阅成功，更新提醒将发送至 ' + v;
+    formNote.style.color = '#d7f6e6';
+    email.value = '';
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  openSubmit.addEventListener('click', function(){
+    modal.classList.add('open');
+    var btn = modal.querySelector('[data-close]');
+    if(btn) btn.focus();
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal || e.target.closest('[data-close]')){
+      modal.classList.remove('open');
+      openSubmit.focus();
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')){
+      modal.classList.remove('open');
+      openSubmit.focus();
+    }
+  });
+
+  /* 回到顶部 */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backtop.classList.add('show'); }
+    else { backtop.classList.remove('show'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前项高亮 */
+  var sections = ['intro','notes','people','news','faq','join'];
+  var navLinks = document.querySelectorAll('nav.main a');
+  function syncNav(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      if(href === '#' + current){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+})();
+</script>
+</body>
+</html>
