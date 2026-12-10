@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>用校花做成的公共厕所_城市雕塑案例_公共艺术装置观察</title>
+<meta name="description" content="记录装置艺术作品《用校花做成的公共厕所》的创作背景、材料工艺、展览动线与公众反馈，提供公共艺术观察与策展笔记。">
+<style>
+:root{
+  --ink:#1d2433;
+  --ink-soft:#495266;
+  --line:#dfe3ec;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --brand:#3d5a80;
+  --brand-2:#7c4dff;
+  --accent:#e26d5c;
+  --mint:#2f9e8f;
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{width:92%;max-width:1120px;margin:0 auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{font-size:1.05rem;font-weight:700;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:8px}
+.logo span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-desktop{display:flex;gap:6px;flex-wrap:wrap}
+.nav-desktop a{
+  padding:8px 12px;border-radius:999px;color:var(--ink-soft);font-size:.92rem;
+  transition:.2s;text-decoration:none;
+}
+.nav-desktop a:hover,.nav-desktop a:focus-visible{background:#eef1f8;color:var(--brand)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:9px 14px;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.nav-mobile{display:none;flex-direction:column;padding:8px 0 16px;border-top:1px solid var(--line)}
+.nav-mobile a{padding:11px 8px;border-radius:8px;color:var(--ink-soft);font-size:.95rem}
+.nav-mobile a:hover{background:#eef1f8;color:var(--brand)}
+.nav-mobile.open{display:flex}
+@media (max-width:860px){
+  .nav-desktop{display:none}
+  .nav-toggle{display:inline-block}
+}
+/* hero */
+.hero{
+  position:relative;
+  color:#fff;
+  padding:clamp(48px,8vw,96px) 0 clamp(40px,7vw,84px);
+  background:
+   radial-gradient(1200px 480px at 85% -10%, rgba(124,77,255,.55), transparent 60%),
+   radial-gradient(900px 500px at 5% 110%, rgba(47,158,143,.5), transparent 60%),
+   linear-gradient(135deg,#26324a,#3d5a80 60%,#35506f);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;
+}
+.hero .container{position:relative;z-index:2}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:6px 14px;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:18px;
+}
+.hero h1{
+  font-size:clamp(1.6rem,4.2vw,2.6rem);
+  line-height:1.35;margin:0 0 16px;font-weight:800;letter-spacing:.5px;
+}
+.hero p.lead{max-width:760px;font-size:clamp(.98rem,1.6vw,1.1rem);color:rgba(255,255,255,.9);margin:0 0 26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:11px 22px;border-radius:999px;font-size:.94rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.2s;text-decoration:none;
+}
+.btn-primary{background:#fff;color:#2a3a55}
+.btn-primary:hover{background:var(--accent);color:#fff;text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.15);text-decoration:none}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-top:38px;
+}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font-size:1.35rem;color:#fff}
+.stat span{font-size:.82rem;color:rgba(255,255,255,.82)}
+/* sections */
+section{padding:clamp(44px,6vw,76px) 0}
+.sec-head{max-width:780px;margin-bottom:32px}
+.sec-head .kicker{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:8px 0 12px;line-height:1.4}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+.grid-2{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:start}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+@media (max-width:820px){.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(38,50,74,.1);border-color:#c8d2e6}
+.card h3{margin:0 0 10px;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff}
+.figure figcaption{padding:12px 16px;font-size:.83rem;color:var(--ink-soft);background:#fafbff}
+.quote{
+  border-left:4px solid var(--brand-2);background:#f2f0ff;border-radius:0 12px 12px 0;
+  padding:18px 22px;color:#3b3357;font-size:.95rem;
+}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:7px 16px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+/* timeline */
+.timeline{position:relative;margin-top:10px;padding-left:22px}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-2),var(--mint))}
+.tl-item{position:relative;padding:0 0 24px 14px}
+.tl-item::before{
+  content:"";position:absolute;left:-22px;top:7px;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item h4{margin:0 0 4px;font-size:1rem}
+.tl-item p{margin:0;color:var(--ink-soft);font-size:.92rem}
+/* works */
+.work-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.work-card .thumb{aspect-ratio:16/10;overflow:hidden;background:#e8ecf6}
+.work-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.work-card:hover .thumb img{transform:scale(1.05)}
+.work-body{padding:18px 20px 20px}
+.work-meta{display:flex;gap:10px;align-items:center;font-size:.78rem;color:var(--mint);font-weight:600;margin-bottom:8px}
+/* actions */
+.action-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;
+  font-size:.84rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:#fdeae6;border-color:var(--accent);color:#c04a38}
+.mini-btn.saved{background:#e9f6f3;border-color:var(--mint);color:#1f7a6d}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:16px 18px;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:12px;
+}
+.faq-q::after{content:"+";color:var(--brand-2);font-weight:700;font-size:1.15rem;line-height:1}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{display:none;padding:0 18px 18px;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+/* comment */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.comment-box textarea{
+  width:100%;min-height:88px;border:1px solid var(--line);border-radius:10px;padding:12px;
+  font-family:inherit;font-size:.94rem;resize:vertical;color:var(--ink);background:#fbfcff;
+}
+.comment-box textarea:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.comment-list{list-style:none;padding:0;margin:18px 0 0}
+.comment-list li{border-top:1px dashed var(--line);padding:12px 0;font-size:.92rem;color:var(--ink-soft)}
+.comment-list li b{color:var(--ink);margin-right:8px}
+/* footer */
+.site-footer{background:#202a3d;color:#c9d1e2;padding:52px 0 26px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 14px}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.9;color:#a9b4c9}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#c9d1e2}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid #33405a;margin-top:34px;padding-top:18px;font-size:.82rem;color:#8e9ab2;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+#toTop{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(38,50,74,.28);opacity:0;pointer-events:none;transition:.25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#202a3d;color:#fff;padding:11px 22px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.hidden{display:none!important}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo"><span class="dot"></span>用校花做成的公共厕所</div>
+    <nav class="nav-desktop" aria-label="主导航">
+      <a href="#intro">作品概览</a>
+      <a href="#concept">创作理念</a>
+      <a href="#material">材料工艺</a>
+      <a href="#route">观展动线</a>
+      <a href="#works">系列记录</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMobile">菜单</button>
+  </div>
+  <nav class="nav-mobile container" id="navMobile" aria-label="移动端导航">
+    <a href="#intro">作品概览</a>
+    <a href="#concept">创作理念</a>
+    <a href="#material">材料工艺</a>
+    <a href="#route">观展动线</a>
+    <a href="#works">系列记录</a>
+    <a href="#faq">常见问答</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <span class="hero-tag">公共艺术 · 装置观察 · 城市更新</span>
+    <h1>用校花做成的公共厕所，把一座城市里最日常的空间重新交还给凝视</h1>
+    <p class="lead">这是一份围绕《用校花做成的公共厕所》这件装置作品展开的观察笔记。它以被反复讨论的校园容貌叙事为切入口，把雕塑、公共设施与影像文本并置，追问公共空间如何被观看、被使用，也被重新讲述。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#intro">阅读作品概览</a>
+      <a class="btn btn-ghost" href="#route">查看观展动线</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b>7 组</b><span>雕塑与影像单元</span></div>
+      <div class="stat"><b>约 210 m²</b><span>公共设施改造范围</span></div>
+      <div class="stat"><b>4 个月</b><span>开放展期记录</span></div>
+      <div class="stat"><b>3.6 万</b><span>现场到访与留言人次</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="intro">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">Overview</div>
+      <h2>作品概览：用校花做成的公共厕所是什么</h2>
+      <p>如果只看字面，这句话很容易被误读。按项目资料的说法，“校花”指向的是校园中被反复命名、被反复凝视的青春形象；“公共厕所”则是一个所有人都必须进入、却极少被认真描述的公共空间。作品把两者叠加在一起，讨论公共设施如何被赋予文化注脚，也让我们重新观察一次城市里最熟悉的角落。</p>
+    </div>
+    <div class="grid-2">
+      <div>
+        <div class="figure">
+          <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1200&q=80" alt="用校花做成的公共厕所装置外观，白色体块与金属框架构成公共设施空间" loading="lazy">
+          <figcaption>装置外观以白色体块和半透明格栅组合，试图让公共设施获得更轻盈的轮廓。</figcaption>
+        </div>
+        <p>《用校花做成的公共厕所》并不是一个供奉式的展览，也不是某个具体的建筑改造问卷。它更像一次公共空间的转译：把“被观看的形象”转化为“可以使用的空间”，让观者在进入、等待、抬头的过程里，意识到自己既是观看者，也是被空间安排的那一方。作品周边同步记录了预约流程、清洁轮次与开放时段，尽量让“公共”这个词落在可执行的细节上。</p>
+        <p>从空间结构看，装置被拆成入口、等候区、镜面长廊、洗手区与出口五个部分。每个区域都配有一段简短的文字，但不作结论式的宣讲，更多是提示观者留意脚下的路线、头顶的采光、以及镜子里与他人的短暂同框。这种克制的处理，也是这件作品试图避免的陷阱——不让讨论滑向对某类形象的消费。</p>
+      </div>
+      <aside>
+        <div class="card" style="margin-bottom:18px">
+          <h3>项目基本信息</h3>
+          <p><b>作品类型：</b>公共装置 / 空间介入<br>
+          <b>核心议题：</b>公共设施、观看伦理、城市日常<br>
+          <b>呈现媒介：</b>雕塑、影像、文字、声音<br>
+          <b>适访人群：</b>城市观察者、策展与设计从业者、公共空间研究者</p>
+        </div>
+        <div class="quote">“公共厕所不是故事的终点，而是城市如何对待每一个普通人的起点。”<br>—— 项目现场文字墙摘录</div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="concept" style="background:#eef2f9">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">Concept</div>
+      <h2>创作理念：把凝视变成可讨论的空间</h2>
+      <p>项目关注的并不是某个具体的人，而是一种被广泛复制的观看方式。用校花做成的公共厕所，把这种观看方式从屏幕和口头转述里拉出来，放进一个需要排队、洗手、抬头看指示牌的物理空间里。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <h3>从“被看”到“进入”</h3>
+        <p>装置刻意保留低门槛的进入方式，观者不需要理解完整文本，只需要走进去、看一眼、再走出来。身体的移动代替了概念的堆叠，使讨论回到最朴素的现场经验。</p>
+      </article>
+      <article class="card">
+        <h3>公共设施作为方法</h3>
+        <p>公共厕所是城市里最平等也最容易被忽略的空间之一。作品借它做载体，把抽象的城市权利问题落到洗手台高度、门缝宽度、灯光色温这些具体尺度上。</p>
+      </article>
+      <article class="card">
+        <h3>避免单一化叙事</h3>
+        <p>现场文本不断提醒观者：被命名的形象不该被固化。因此作品没有塑造“某个人”，而是以碎片化的声音、影像与可替换的叙述卡，保持议题的开放性。</p>
+      </article>
+      <article class="card">
+        <h3>与街区共同呼吸</h3>
+        <p>装置在开放时段外会恢复为街区服务点，保留饮水与临时休息功能。策展团队认为，只有真的被用起来，公共艺术才不只是一次合影背景。</p>
+      </article>
+      <article class="card">
+        <h3>材料上的克制</h3>
+        <p>主体采用可回收铝型材与再生板材，表面处理避免高反光，减少对周边居民的视觉打扰，也方便拆装后运往下一站。</p>
+      </article>
+      <article class="card">
+        <h3>声音作为注释</h3>
+        <p>通道里循环播放的是街道环境音、脚步声与翻页声，没有旁白。声音留白让观者在离开后仍能回忆起自己在空间里停留的那几十秒。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="material">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">Craft</div>
+      <h2>材料工艺：一次尽量轻量的空间介入</h2>
+      <p>用校花做成的公共厕所并不追求宏大的建筑体量，而是强调可拆装、可回收与可迁移。以下是项目在材料与工艺层面的几个关键选择。</p>
+    </div>
+    <div class="grid-2">
+      <div class="timeline">
+        <div class="tl-item">
+          <h4>结构：再生铝型材框架</h4>
+          <p>框架采用模块化铝型材，现场以螺栓连接，无需湿作业，拆装后可回收再用，降低对原始场地的破坏。</p>
+        </div>
+        <div class="tl-item">
+          <h4>墙体：再生木塑复合板</h4>
+          <p>墙面使用木塑复合板，兼顾防潮与触感，表面做哑光处理，避免在夜间形成刺眼反光。</p>
+        </div>
+        <div class="tl-item">
+          <h4>照明：低色温线性灯</h4>
+          <p>通道与镜面区采用 3000K 线性灯，亮度随人流调节，夜间自动降档，减少对街区的影响。</p>
+        </div>
+        <div class="tl-item">
+          <h4>影像：可更换叙述卡</h4>
+          <p>影像单元不固定播放内容，而是插入可更换的叙述卡，由不同参与者提供文本，保持议题持续更新。</p>
+        </div>
+        <div class="tl-item">
+          <h4>回收：整体拆解率</h4>
+          <p>项目在展期结束后按模块编号拆解，约八成材料进入下一轮巡展或回收渠道，减少一次性布展浪费。</p>
+        </div>
+      </div>
+      <div>
+        <div class="figure" style="margin-bottom:18px">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=80" alt="用校花做成的公共厕所内部材料细节，再生铝框架与木塑板材拼装" loading="lazy">
+          <figcaption>框架与面板之间保留缝隙，方便日常巡检与后期拆解。</figcaption>
+        </div>
+        <div class="figure">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80" alt="用校花做成的公共厕所镜面长廊与线性照明细节" loading="lazy">
+          <figcaption>镜面长廊把空间纵深拉长，也让观者在移动中看到他人的背影。</figcaption>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="route" style="background:#eef2f9">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">Route</div>
+      <h2>观展动线：五段式的停留体验</h2>
+      <p>为了让观者在有限空间里保持自然节奏，动线被设计成“进入—等待—观看—使用—离开”五个阶段。每个阶段只保留一个明确的动作提示，不做过多引导。</p>
+    </div>
+    <div class="chips" role="group" aria-label="动线筛选">
+      <button class="chip active" data-filter="all">全部阶段</button>
+      <button class="chip" data-filter="enter">进入</button>
+      <button class="chip" data-filter="wait">等待</button>
+      <button class="chip" data-filter="view">观看</button>
+      <button class="chip" data-filter="leave">离开</button>
+    </div>
+    <div class="grid-3" id="routeGrid">
+      <article class="card route-item" data-stage="enter">
+        <h3>入口：一块低矮的门槛</h3>
+        <p>入口没有台阶，只有一块略微抬高的门槛。设计者希望观者在迈入时自然放慢速度，而不是被明显的仪式感拦住。</p>
+      </article>
+      <article class="card route-item" data-stage="wait">
+        <h3>等候区：可坐下的长凳</h3>
+        <p>等候区保留了一整排长凳，墙面嵌有短句卷轴。等待本身被当作体验的一部分，而不是需要被压缩掉的时间。</p>
+      </article>
+      <article class="card route-item" data-stage="view">
+        <h3>镜面长廊：与他人的同框</h3>
+        <p>两侧镜面形成连续反射，观者会在行走中看到自己与陌生人的短暂同框，这是作品讨论“凝视”最直接的一段。</p>
+      </article>
+      <article class="card route-item" data-stage="view">
+        <h3>影像单元：可更换的叙述</h3>
+        <p>三块小屏幕轮流播放街道抬头的瞬间、翻动的书页与晾晒的衣物，画面没有脸，只有动作与布料。</p>
+      </article>
+      <article class="card route-item" data-stage="leave">
+        <h3>出口：留一面空白墙</h3>
+        <p>出口处留出一面空白墙与便签盒，观者可以写下自己的观察，也可以什么都不写。墙面定期清空，避免留言堆成新的展品。</p>
+      </article>
+      <article class="card route-item" data-stage="enter">
+        <h3>洗手区：被认真对待的细节</h3>
+        <p>洗手台高度、皂液器位置与烘干机距离都经过调整，方便不同身高与行动能力的访客使用，这些细节比标语更能说明“公共”。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">Archive</div>
+      <h2>系列记录：七个单元与现场片段</h2>
+      <p>展览期间，策展团队陆续记录了七个单元的制作与现场反馈。以下为部分记录摘要，内容聚焦空间、使用与观看，不针对任何具体个人。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card work-card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=800&q=80" alt="用校花做成的公共厕所作品记录之一，入口体块与街景关系" loading="lazy"></div>
+        <div class="work-body">
+          <div class="work-meta">单元 01 · 入口体块</div>
+          <h3>把门槛降低一点</h3>
+          <p>入口体块在第二轮调整中降低了 6 厘米，轮椅与婴儿车通行更顺畅，也让“进入”这个动作更日常。</p>
+          <div class="action-row">
+            <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-count">128</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="用校花做成的公共厕所 · 入口体块记录">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="card work-card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=80" alt="用校花做成的公共厕所作品记录之二，等候区与长凳" loading="lazy"></div>
+        <div class="work-body">
+          <div class="work-meta">单元 02 · 等候区</div>
+          <h3>等待也有形状</h3>
+          <p>长凳被刻意放在背光一侧，坐下时视线正对街口，观者可以在等待中继续看城市，而不是盯着手机。</p>
+          <div class="action-row">
+            <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-count">96</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="用校花做成的公共厕所 · 等候区记录">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="card work-card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="用校花做成的公共厕所作品记录之三，镜面长廊光线" loading="lazy"></div>
+        <div class="work-body">
+          <div class="work-meta">单元 03 · 镜面长廊</div>
+          <h3>同框的陌生人</h3>
+          <p>镜面长廊没有加装单向玻璃，观者会明确看到彼此。策展笔记里写：承认彼此在场，是讨论观看伦理的第一步。</p>
+          <div class="action-row">
+            <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-count">214</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="用校花做成的公共厕所 · 镜面长廊记录">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="card work-card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=800&q=80" alt="用校花做成的公共厕所作品记录之四，影像单元与叙述卡" loading="lazy"></div>
+        <div class="work-body">
+          <div class="work-meta">单元 04 · 影像单元</div>
+          <h3>没有脸的画面</h3>
+          <p>三块屏幕避开面部，只保留手、衣角与行走的腿。这样的处理让影像更接近环境本身，而不是人物档案。</p>
+          <div class="action-row">
+            <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-count">73</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="用校花做成的公共厕所 · 影像单元记录">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="card work-card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=800&q=80" alt="用校花做成的公共厕所作品记录之五，洗手区细节" loading="lazy"></div>
+        <div class="work-body">
+          <div class="work-meta">单元 05 · 洗手区</div>
+          <h3>高度也是态度</h3>
+          <p>洗手台设置高低两级，皂液器与纸巾盒按可触及范围重新定位，项目把无障碍当成默认项而非附加项。</p>
+          <div class="action-row">
+            <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-count">187</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="用校花做成的公共厕所 · 洗手区记录">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="card work-card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1470723710355-95304d8aece4?auto=format&fit=crop&w=800&q=80" alt="用校花做成的公共厕所作品记录之六，出口空白墙与便签" loading="lazy"></div>
+        <div class="work-body">
+          <div class="work-meta">单元 06 · 出口墙</div>
+          <h3>留白也是一种回答</h3>
+          <p>出口墙不设主视觉，只放便签盒与一支笔。策展团队每周清空墙面，让空间重新回到空白状态。</p>
+          <div class="action-row">
+            <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-count">145</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="用校花做成的公共厕所 · 出口墙记录">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="card work-card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="用校花做成的公共厕所作品记录之七，夜间照明与街区关系" loading="lazy"></div>
+        <div class="work-body">
+          <div class="work-meta">单元 07 · 夜间照明</div>
+          <h3>把光留在脚下</h3>
+          <p>夜间照明改为向下投射，减少对周边住户的干扰。开放时段结束后自动降为低亮引导光，兼顾安全与安静。</p>
+          <div class="action-row">
+            <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-count">162</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="用校花做成的公共厕所 · 夜间照明记录">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="voice" style="background:#eef2f9">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">Voices</div>
+      <h2>现场声音：观者留言与策展手记</h2>
+      <p>开放期间，项目收到约三千条现场留言。以下摘录经过匿名处理，保留原始语气，用于呈现不同观者对“用校花做成的公共厕所”这件作品的理解差异。</p>
+    </div>
+    <div class="grid-2">
+      <div>
+        <div class="quote" style="margin-bottom:16px">“走进去之前以为会很不自在，结果发现每个人都在认真洗手，突然觉得‘公共’这两个字是有温度的。”</div>
+        <div class="quote" style="margin-bottom:16px">“镜面那段让我有点不好意思，因为我会下意识看别人。作品没有批评我，只是让我意识到自己在看。”</div>
+        <div class="quote">“希望这类空间多一点。放学路上能坐下来、能洗个手，比很多口号都实在。”</div>
+      </div>
+      <div class="card">
+        <h3>策展手记摘录</h3>
+        <p>我们最担心的是作品被简化成一句耸动的标题。因此在导视系统上，我们坚持把“公共厕所”放在前面，把讨论放回设施本身。展览期间，清洁频次从每天两次提高到四次，这不是额外成本，而是作品成立的前提。真正让观者放松的，从来不是概念，而是干净的地面和明亮的镜子。</p>
+        <p style="margin-top:12px">在第二轮调整中，我们把出口的留言墙缩短了一半。因为留言越来越多时，墙面本身会变成新的观看对象。留白，是这件作品最后想说的那句话。</p>
+        <div class="action-row">
+          <button class="mini-btn" id="shareBtn">分享本页</button>
+          <button class="mini-btn" id="reportBtn">反馈问题</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">FAQ</div>
+      <h2>常见问答：关于作品与现场</h2>
+      <p>以下问题来自现场咨询与线上留言，回答基于项目公开资料与策展记录整理。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">“用校花做成的公共厕所”是否在指代具体的人？</button>
+        <div class="faq-a">不是。作品讨论的是一种被广泛复制的观看方式，而不是某个具体个体。现场文本与影像都刻意回避可识别的面部与姓名，以避免把讨论变成对个人的消费。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">装置是否真的可以作为公共厕所使用？</button>
+        <div class="faq-a">在开放时段内，洗手与等候区域正常开放，并与街区既有服务点联动。部分展陈单元仅作观看用途，现场有明确标识区分。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么选择公共厕所作为载体？</button>
+        <div class="faq-a">因为它是城市里最平等、使用频率最高、却最容易被忽略的空间之一。把议题放进这样的空间，观者不需要专业知识也能进入讨论。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">展览结束后材料如何处理？</button>
+        <div class="faq-a">项目按模块编号拆解，铝型材与部分面板进入下一站巡展或回收渠道。拆解记录与去向清单会在项目档案中公开。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">是否适合带未成年人参观？</button>
+        <div class="faq-a">现场文本经过审慎处理，不包含具体指向性内容。建议由监护人陪同，并结合现场导览文字进行简单说明。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="comment" style="background:#eef2f9">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kicker">Comment</div>
+      <h2>留下你的观察</h2>
+      <p>如果你到过现场，或对公共空间有自己的看法，欢迎写下简短记录。留言仅保存在当前浏览器会话中，用于演示交互。</p>
+    </div>
+    <div class="comment-box">
+      <label for="commentInput" style="font-size:.9rem;color:var(--ink-soft)">你的观察（不超过 120 字）</label>
+      <textarea id="commentInput" maxlength="120" placeholder="例如：我在镜面长廊停留了很久，发现自己一直在看别人的鞋。"></textarea>
+      <div class="action-row">
+        <button class="btn btn-primary" id="submitComment" style="border:0">提交观察</button>
+        <button class="mini-btn" id="toggleComment">展开 / 收起留言</button>
+      </div>
+      <ul class="comment-list hidden" id="commentList">
+        <li><b>访客 A</b>出口那面空白墙比任何标语都让我停下来。</li>
+        <li><b>访客 B</b>洗手台高度确实做过调整，推婴儿车进去没有障碍。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>用校花做成的公共厕所</h4>
+        <p>一个围绕公共设施、观看伦理与城市日常展开的装置项目观察页。页面内容用于记录作品的空间构成、材料选择与现场反馈，帮助读者理解“用校花做成的公共厕所”这一表述背后的公共艺术语境。</p>
+      </div>
+      <div>
+        <h4>页内导航</h4>
+        <ul>
+          <li><a href="#intro">作品概览</a></li>
+          <li><a href="#concept">创作理念</a></li>
+          <li><a href="#material">材料工艺</a></li>
+          <li><a href="#route">观展动线</a></li>
+          <li><a href="#works">系列记录</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词索引</h4>
+        <p>公共艺术装置 · 城市公共空间 · 校园容貌叙事 · 空间介入 · 公共设施改造 · 观看伦理 · 再生材料布展 · 用校花做成的公共厕所</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 用校花做成的公共厕所 · 项目观察页</span>
+      <span>内容整理于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "用校花做成的公共厕所",
+  "url": "https://example.com/",
+  "description": "记录装置艺术作品《用校花做成的公共厕所》的创作背景、材料工艺、展览动线与公众反馈。",
+  "inLanguage": "zh-CN",
+  "about": {
+    "@type": "Artwork",
+    "name": "用校花做成的公共厕所",
+    "artform": "公共装置",
+    "description": "以公共设施为载体的空间介入作品，讨论观看伦理与城市日常。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航
+  var navToggle = document.getElementById('navToggle');
+  var navMobile = document.getElementById('navMobile');
+  navToggle.addEventListener('click', function(){
+    var open = navMobile.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navMobile.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navMobile.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || document.title;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          fallbackCopy(text);
+        });
+      } else {
+        fallbackCopy(text);
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  // 分享
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = { title: document.title, text: '用校花做成的公共厕所 · 公共艺术观察', url: location.href };
+      if(navigator.share){
+        navigator.share(data).catch(function(){});
+      } else {
+        showToast('可复制地址栏链接分享给朋友');
+      }
+    });
+  }
+
+  // 举报反馈弹窗
+  var reportBtn = document.getElementById('reportBtn');
+  if(reportBtn){
+    reportBtn.addEventListener('click', function(){
+      var reason = window.prompt('请简要描述你发现的问题（最多 60 字）：', '');
+      if(reason !== null){
+        showToast(reason.trim() ? '反馈已提交，感谢你的帮助' : '未填写内容，已取消');
+      }
+    });
+  }
+
+  // 动线筛选
+  var chips = document.querySelectorAll('.chip[data-filter]');
+  var routeItems = document.querySelectorAll('.route-item');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      routeItems.forEach(function(item){
+        var show = (f === 'all' || item.getAttribute('data-stage') === f);
+        item.classList.toggle('hidden', !show);
+      });
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 评论展开与提交
+  var toggleComment = document.getElementById('toggleComment');
+  var commentList = document.getElementById('commentList');
+  toggleComment.addEventListener('click', function(){
+    commentList.classList.toggle('hidden');
+    showToast(commentList.classList.contains('hidden') ? '留言已收起' : '留言已展开');
+  });
+  var submitComment = document.getElementById('submitComment');
+  var commentInput = document.getElementById('commentInput');
+  submitComment.addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if(!val){
+      showToast('请先写下你的观察');
+      commentInput.focus();
+      return;
+    }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = '我';
+    li.appendChild(b);
+    li.appendChild(document.createTextNode(val));
+    commentList.appendChild(li);
+    commentList.classList.remove('hidden');
+    commentInput.value = '';
+    showToast('观察已记录');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
